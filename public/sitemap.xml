@@ -368,5 +368,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eurohotel.lviv.ua/blog/de-smachno-posnidaty-u-lvovi-naykrashchi-ideyi-dlya-rannikh-i-piznikh-snidankiv-i-lokatsiy"/>
   </url>
 
+  <url>
+    <loc>https://eurohotel.lviv.ua/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eurohotel.lviv.ua/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eurohotel.lviv.ua/en/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eurohotel.lviv.ua/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+  </url>
+  <url>
+    <loc>https://eurohotel.lviv.ua/en/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eurohotel.lviv.ua/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eurohotel.lviv.ua/en/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eurohotel.lviv.ua/blog/romantichni-mistsia-lvova-kudy-pity-na-pobachennia-ta-provesty-chas-udvokh"/>
+  </url>
+
 </urlset>
 
